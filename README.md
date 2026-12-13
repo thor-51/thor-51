@@ -126,7 +126,7 @@ A Python reimplementation of `grep`, extended with extra features.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=thor-51&theme=tokyonight&include_all_commits=true&count_private=true" />
+<img src="https://streak-stats.demolab.com?user=thor-51&theme=tokyonight&include_all_commits=true&count_private=true&starting_year=2026" />
 
 </div>
 
