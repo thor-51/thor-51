@@ -10,7 +10,6 @@
 
 <br>
 
-- 🎓 CS student @ **VIT Vellore** ('27)
 - 🛡️ Incoming **Technical Support Intern @ Palo Alto Networks** (Jan 2027)
 - 🛠️ I build **systems, networking and backend** software in **C++, Java and Python**, and I measure it before I call it done
 - 🔬 Research on **safe reinforcement-learning self-healing** for microservices ([AEGIS](https://github.com/thor-51/aegis))
