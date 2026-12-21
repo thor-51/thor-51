@@ -13,7 +13,7 @@
 - 🛡️ Incoming **Technical Support Intern @ Palo Alto Networks** (Jan 2027)
 - 🛠️ I build **systems, networking and backend** software in **C++, Java and Python**, and I measure it before I call it done
 - 🔬 Research on **safe reinforcement-learning self-healing** for microservices ([AEGIS](https://github.com/thor-51/aegis))
-- 📝 Writing up what I learn: [dev.to](https://dev.to/YOUR-NAME/YOUR-ARTICLE)
+- 📝 Writing up what I learn: [dev.to](https://dev.to/thor-51)
 - 💬 Ask me about networking, system design, or how to test that a system doesn't lose data
 
 <br>
