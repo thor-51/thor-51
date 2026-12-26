@@ -4,7 +4,7 @@ I build **systems, networking and backend software** in **C++, Java and Python**
 
 - Incoming intern at **Palo Alto Networks** (January 2027)
 - Co-author of [AEGIS](https://github.com/thor-51/aegis), a study of whether safety gates help AI agents repair microservices
-- [LinkedIn](https://www.linkedin.com/in/aryanvatsal) · [dev.to](https://dev.to/thor-51) · [X](https://x.com/aryanvatsal15) · [Medium](https://medium.com/@aryanvatsal15)
+- [LinkedIn](https://www.linkedin.com/in/aryanvatsal) · [Medium](https://medium.com/@aryanvatsal15)
 
 ## Featured work
 
