@@ -1,5 +1,7 @@
 # Hi, I'm Aryan Vatsal
 
+![Profile Views](https://komarev.com/ghpvc/?username=thor-51&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+
 I build **systems, networking and backend software** in **C++, Java and Python**, and I test how it behaves when things break.
 
 - Incoming intern at **Palo Alto Networks** (January 2027)
