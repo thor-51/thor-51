@@ -2,48 +2,36 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=thor-51&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
-I build **systems, networking and backend software** in **C++, Java and Python**, and I test how it behaves when things break.
+**I build systems that survive failure, and test whether AI can be trusted to fix them.**
 
 - Incoming intern at **Palo Alto Networks** (January 2027)
-- Co-author of [AEGIS](https://github.com/thor-51/aegis), a study of whether safety gates help AI agents repair microservices
 - [LinkedIn](https://www.linkedin.com/in/aryanvatsal) · [Medium](https://medium.com/@aryanvatsal15)
 
-## Featured work
+## Systems that survive failure
 
 ### [edge-telemetry-gateway](https://github.com/thor-51/edge-telemetry-gateway)
-**C++17 · TLS 1.3 · epoll/kqueue · MQTT · Prometheus**
+*What if the network keeps dropping?* · C++17, TLS 1.3, epoll/kqueue, MQTT
 
-Streams sensor data from edge devices to a collector over links that drop, stall and get attacked.
+Streams sensor data from edge devices to a collector. With connections aborted every ~200 ms, 100,000 of 100,000 readings still arrive exactly once. One collector handles 5,000 devices on 10–15% of a CPU core.
 
-- **No data loss:** with connections aborted every ~200 ms, 100,000 of 100,000 readings arrive exactly once
-- **Scale:** 5,000 devices at 100k readings/s on 10–15% of one core
-- **Security:** mutual TLS with a certificate per device, replay-protected UDP and a written threat model
-- **Testing:** 165 tests, plus fuzzing, ASan, TSan, valgrind and native ARM64 in CI
+### [Pulsar](https://github.com/thor-51/Pulsar)
+*What if the alerts don't fire?* · Node.js, OpenTelemetry, Prometheus, Loki, Tempo
+
+An observability stack that injects seven failures into itself in CI. Each time, it checks that the right alerts fire, that no false ones do, and that the right service gets the blame.
 
 ### [FlowPay](https://github.com/thor-51/FlowPay)
-**Java 21 · Spring Boot 3 · Kafka · PostgreSQL · Redis**
+*What if a payment is sent twice?* · Java 21, Spring Boot, Kafka, PostgreSQL, Redis
 
-An event-driven payment service that accepts transfers over REST and settles them asynchronously.
+An event-driven payment service with idempotency keys, deadlock-safe locking, retries and dead-lettering. Accepted 577 transfer requests/s without errors on one laptop.
 
-- **Correctness:** Redis-backed idempotency keys, deadlock-safe account locking, retries with backoff and dead-lettering
-- **Load test:** accepted 577 transfer requests/s with no errors, p99 140.6 ms, with the whole stack on one laptop
-- **Testing:** 40 tests across unit, slice and Testcontainers integration suites
+## Can AI be trusted to fix them?
 
-### [AEGIS](https://github.com/thor-51/aegis) · research
-**Python · reinforcement learning · Kubernetes · Chaos Mesh** · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25079862.svg)](https://doi.org/10.5281/zenodo.25079862)
+### [AEGIS](https://github.com/thor-51/aegis)
+*Do safety gates help an AI repair microservices?* · Python, reinforcement learning, Kubernetes · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25079862.svg)](https://doi.org/10.5281/zenodo.25079862)
 
-Do runtime gates make AI-driven repair of microservices safer? Mostly no. Across 30 training seeds and 7 fault regimes, a random gate limited to the same actions did as well as a trained detector. Joint work with Josithaa Joseph and Dr. Sayan Sikder.
+Mostly no. Across 30 training seeds and 7 fault regimes, a random gate limited to the same actions did as well as a trained detector. Joint work with Josithaa Joseph and Dr. Sayan Sikder.
 
-## More projects
+### outage-replay · in progress
+*Do AI agents make outages worse?* · Python, Kubernetes
 
-| Project | What it does | Built with |
-|---|---|---|
-| [FileCrypt](https://github.com/thor-51/FileCrypt) | Encrypted file storage and sharing with role-based access and audit logs. 1,063 requests/s at p99 154 ms with 500 concurrent users | Node.js, PostgreSQL, Redis, S3 |
-| [Pulsar](https://github.com/thor-51/Pulsar) | Metrics, logs and alerts for Node.js apps from one `docker compose up` | Grafana, Prometheus, Loki |
-| [MacGuard](https://github.com/thor-51/macguard) | Read-only, plain-English security checkup for macOS | Python |
-
-## Tools I use
-
-**Languages:** C++, Java, Python, JavaScript  
-**Backend and data:** Spring Boot, Node.js, Kafka, PostgreSQL, Redis, MongoDB  
-**Infrastructure:** Linux, Docker, Kubernetes, GitHub Actions, AWS, Prometheus, Grafana
+Breaks a Kubernetes app, lets an AI agent try to fix it, and measures whether it helped or did more harm.
