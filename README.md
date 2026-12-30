@@ -1,4 +1,4 @@
-# Hi, I am Aryan Vatsal
+# Hi, I'm Aryan Vatsal
 
 ![Profile Views](https://komarev.com/ghpvc/?username=thor-51&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
