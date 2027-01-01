@@ -7,7 +7,7 @@
 - Incoming intern at **Palo Alto Networks** (January 2027)
 - [LinkedIn](https://www.linkedin.com/in/aryanvatsal) · [Medium](https://medium.com/@aryanvatsal15)
 
-## Systems that survive failures
+## Systems that survive failure
 
 ### [edge-telemetry-gateway](https://github.com/thor-51/edge-telemetry-gateway)
 *What if the network keeps dropping?* · C++17, TLS 1.3, epoll/kqueue, MQTT
